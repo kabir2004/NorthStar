@@ -11,7 +11,6 @@ import AnalystPage from '@/pages/AnalystPage';
 import TransactionsPage from '@/pages/TransactionsPage';
 import CategoriesPage from '@/pages/CategoriesPage';
 import ReportsPage from '@/pages/ReportsPage';
-import CloseMonthPage from '@/pages/CloseMonthPage';
 import RulesAutomationPage from '@/pages/RulesAutomationPage';
 import DocumentsPage from '@/pages/DocumentsPage';
 import SettingsPage from '@/pages/SettingsPage';

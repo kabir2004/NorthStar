@@ -80,10 +80,10 @@ export function Sidebar({ collapsed = false, onToggle }: SidebarProps) {
         <div className={cn('flex items-center gap-2 h-20 shrink-0 transition-[padding] duration-300 ease-in-out', collapsed ? 'px-3 justify-center' : 'px-6 justify-between')}>
           {!collapsed && (
             <div className="relative flex items-center gap-2 min-w-0 flex-1 justify-start">
-              <img src={GoliathLogo} alt="Goliath" className="h-7 w-7 object-contain dark:hidden" />
-              <img src={GoliathLogoDark} alt="Goliath" className="h-7 w-7 object-contain hidden dark:block" />
+              <img src={NorthStarLogo} alt="NorthStar" className="h-7 w-7 object-contain dark:hidden" />
+              <img src={NorthStarLogoDark} alt="NorthStar" className="h-7 w-7 object-contain hidden dark:block" />
               <span className="text-xl font-bold text-foreground tracking-tighter whitespace-nowrap overflow-hidden">
-                Goliath
+                NorthStar
               </span>
             </div>
           )}
